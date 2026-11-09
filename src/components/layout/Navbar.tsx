@@ -68,7 +68,7 @@ export function Navbar({ courses, categories, onSelectCourse }: NavbarProps) {
           : 'bg-white/80 backdrop-blur-sm'
       }`}
     >
-      <div className="container-page flex h-16 items-center justify-between gap-4 lg:h-18">
+      <div className="container-page flex h-16 items-center justify-between gap-4">
         <a href="#top" className="flex shrink-0 items-center gap-2" aria-label="Khan Academy home">
           <span className="flex h-9 w-9 items-center justify-center rounded-xl bg-primary-700 text-white">
             <GraduationCap className="h-5 w-5" />
